@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopnow</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+<!--navbar-->
+   <section id="header">
+        <a href="#"><img src="images/logo.jpg" alt="shopnow logo"></a>
+        <div>
+            <ul id="navbar">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            
+            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>    
+        </ul>
+        </div>
+    </section>
+  
+<!--Hero-->    
+    <section id="hero">
+        <h4>Trade-in-offer</h4>
+        <h2>Super value deals</h2>
+        <h1>On all products</h1>
+        <p>Save more with coupons & up to 70% off</p>
+        <button onclick="window.location.href='shop.html';">Shop</button>
+    </section>
+
+<!--feature-->
+<section id="feature" class="section-p1">
+    <div class="fe-box">
+        <img src="images/f1.jpg" alt="">
+        <h6>Free shipping</h6>
+    </div>
+    <div class="fe-box">
+        <img src="images/f2.jpg" alt="">
+        <h6>Online Order</h6>
+    </div>
+    <div class="fe-box">
+        <img src="images/f3.jpg" alt="">
+        <h6>Save Money</h6>
+    </div>
+    <div class="fe-box">
+        <img src="images/f4.jpg" alt="">
+        <h6>Promotions</h6>
+    </div>
+    <div class="fe-box">
+        <img src="images/f5.jpg" alt="">
+        <h6>Happy Sell</h6>
+    </div>
+    <div class="fe-box">
+        <img src="images/f6.jpg" alt="">
+        <h6>F24/7 Support</h6>
+    </div>
+    
+</section>
+
+<!--prodect section-->
+<section id="product1" class="section-p1">
+    <h2>Featured products</h2>
+    <p>Summer Collection New Morden Design</p>
+    <div class="pro-container">
+        <div  class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i4.jpg" alt="">
+            <div class="des">
+                <span>M Regularity</span>
+                <h5>Men's Full Sleeve Denim Shirt</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 999</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>        
+        </div>
+
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i1.jpg" alt="">
+            <div class="des">
+                <span>adidas</span>
+                <h5>Cartoon Astronaut T-shirts</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 899</h4>
+                </h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i2.jpg" alt="">
+            <div class="des">
+                <span>Novelty Fashion</span>
+                <h5>Quirky Cartoon Graphic Camp Collar Shirt</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs.799</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i3.jpg" alt="">
+            <div class="des">
+                <span>Themed Fashion</span>
+                <h5>Ancient Egyptian Hieroglyph/Motif Camp Collar Shirt</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 699</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';" src="images/i5.jpg" alt="">
+            <div class="des">
+                <span>Boomerang</span>
+                <h5>Men's Long Sleeve Color Block Rugby Paint</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 1399</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div  class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i6.jpg" alt="">
+            <div class="des">
+                <span>Campus Crew</span>
+                <h5>Tri-Colour Collegiate Rugby Shirt</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 1799</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i7.jpg" alt="">
+            <div class="des">
+                <span>StreetFlow Denim</span>
+                <h5>Noir Wash Baggy Fit Jeans</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 1499</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div  class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i8.jpg" alt="">
+            <div class="des">
+                <span>Urban Grind</span>
+                <h5>Street-Edge Denim Cargo Joggers</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 1599</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+
+</section>
+
+<!--banner-->
+<section id="banner" class="section-m1">
+    <h4>Repair Services</h4>
+    <h2>Up to <span>70% off</span>-All t-shirts & Accessories</h2>
+    <button class="normal">Explore More</button>
+</section>
+
+<!--for new arrival-->
+<section id="product1" class="section-p1">
+    <h2>New Arrivals</h2>
+    <p>Summer Collection New Morden Design</p>
+     <div class="pro-container">
+        <div class="pro">
+            <img onclick="window.location.href='sproduct.html';" src="images/i9.jpg" alt="">
+            <div class="des">
+                <span>Vagabond Canvas</span>
+                <h5>The Pharaoh's Journey Resort Shirt</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 649</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i10.jpg" alt="">
+            <div class="des">
+                <span>Aura Threads</span>
+                <h5>Zenith Oversized Graphic Tee</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 899</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';" src="images/i11.jpg" alt="">
+            <div class="des">
+                <span>URBAN PULSE</span>
+                <h5>Cosmic Drift Oversized Tee</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 788</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i12.jpg" alt="">
+            <div class="des">
+                <span>Echo Base</span>
+                <h5>Half-Sleeve Print 'The Summer Vibe</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 999</h4>
+            </div>
+           <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i13.jpg" alt="">
+            <div class="des">
+                <span>Puma</span>
+                <h5>Carina 2.0 Platform Sneaker</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 3500</h4>
+            </div>
+           <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i14.jpg" alt="">
+            <div class="des">
+                <span>RedTape</span>
+                <h5>Classic Chunky Sneaker</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 1700</h4>
+            </div>
+            <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div class="pro">
+            <img onclick="window.location.href='sproduct.html';"src="images/i15.jpg" alt="">
+            <div class="des">
+                <span>Nike</span>
+                <h5>Court Vision Low Next Nature</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 4000</h4>
+            </div>
+           <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+          <div  class="pro">
+            <img onclick="window.location.href='sproduct.html';" src="images/i16.jpg" alt="">
+            <div class="des">
+                <span>REDTAPE</span>
+                <h5>Chunky Sneakers</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Rs. 2599</h4>
+            </div>
+               <a class="cart" href="#" onclick="addToCart(this, event)"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+   
+
+
+</section>
+
+<!--small banner-->
+<section id="sm-banner" class="section-p1">
+    <div class="banner-box">
+        <h4>crazy deals</h4>
+        <h2>buy 1 get 1 free</h2>
+        <span>The best classic dress is on sale at shopnow</span>
+        <button class="white">Learn More</button>
+    </div>
+    <div class="banner-box  banner-box2">
+        <h4>spring/summer</h4>
+        <h2>upcomming season</h2>
+        <span>The best classic dress is on sale at shopnow</span>
+        <button class="white">Collection</button>
+    </div>
+</section>
+
+<!--text banner-->
+<section id="banner3">
+       <div class="banner-box">
+        <h2>SEASONAL SALE</h2>
+        <h3>Winter Collection -50%OFF</h3>
+        </div>
+        <div class="banner-box banner-box2">
+        <h2>NEW FOOTWEAR COLLECTION</h2>
+        <h3>Spring / Summer</h3>
+        </div>
+        <div class="banner-box banner-box3">
+        <h2>T-SHIRTS</h2>
+        <h3>New trandy Prints</h3>
+        </div>
+
+</section>
+
+<!--newsletter-->
+<section id="newsletter" class="section-p1" class="section-m1">
+    <div class="newstext">
+        <h4>Sign Up For Newsletters</h4>\
+        <p>Get e-mail updates about our latest shop and <span>special offers.</span></p>
+    </div>
+    <div class="form">
+        <input type="text" name="" id="" placeholder="Your email address">
+        <button class="normal">Sign Up</button>
+    </div>
+</section>
+<!--footer-->
+<footer class="section-p1">
+    <div class="col">
+        <img class="logo"src="images/logo.jpg" alt=""hei>
+        <h4>Contact</h4>
+        <p><strong>Address:</strong>Shopnow Unit No. 45, 3rd Floor, Sunrise Shopping Complex, MG Road, Bengaluru – 560001 Karnataka, India</p>
+        <p><strong>Phone:</strong>+91 0124262857 /+01 22222 5222</p>
+        <p><strong>Hours:</strong>10:00 -18:00,Mon-Sat</p>
+        <div class="follow">
+            <h4>follow Us</h4>
+        </div>
+        <div class="icon">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-pinterest-p"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </div>
+    <div class="col">
+        <h4>About</h4>
+        <a href="#">About Us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Contact Us</a>
+    </div>
+    <div class="col">
+        <h4>My Accounts</h4>
+        <a href="#">Sign In</a>
+        <a href="#">View Cart</a>
+        <a href="#">My Wistlist</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Help</a>
+    </div>
+    <div class="col install">
+        <h4>Install App</h4>
+        <p>From App Store or google play</p>
+        <div class="row">
+            <img src="images/footer1.jpg" alt="">
+            <img src="images/footer2.jpg" alt="">
+        </div>
+        <p>Secured Payment Gateways</p>
+        <img src="images/footer3.jpg" alt="">
+
+    </div>
+</footer>
+
+
+
+    <script src="script.js"></script>
+    <script src="script1.js"></script>
+
+</body>
+</html>
